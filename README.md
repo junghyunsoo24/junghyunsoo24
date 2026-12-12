@@ -1,6 +1,6 @@
 # Hyunsoo Jung
 
-**XML/Compose/Flutter 경험 & 리팩터링 및 유지보수 경력 & 플레이스토어 앱 출시를 한 앱 개발자**
+**﻿Compose·Flutter 경험, 리팩터링·유지보수 경력의 앱 출시 Android 개발자**
 
 ## 앱 출시
 ### [자가비 홀덤(2026.08 ~)](https://play.google.com/store/apps/details?id=kr.aviss.holdem.holdemandroid)
